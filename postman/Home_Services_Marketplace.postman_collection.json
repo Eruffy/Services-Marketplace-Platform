@@ -1,0 +1,306 @@
+{
+    "info": {
+        "name": "Home Services Marketplace Platform",
+        "description": "Postman collection for the On-Demand Home Services Marketplace Platform.\n\nAll request bodies are editable - change the values before sending.\n\nServices:\n- User Service (WildFly + EJB): Port 8080\n- Service Catalog (Spring Boot): Port 8081\n- Booking Service (Spring Boot): Port 8082\n- Notification Service (Spring Boot): Port 8083",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Admin Operations",
+            "item": [
+                {
+                    "name": "Add Service Category",
+                    "request": {
+                        "method": "POST",
+                        "header": [{"key": "Content-Type", "value": "application/json"}],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"name\": \"Plumbing\",\n    \"description\": \"Plumbing repair and installation services\"\n}"
+                        },
+                        "url": {"raw": "http://localhost:8081/api/categories", "protocol": "http", "host": ["localhost"], "port": "8081", "path": ["api", "categories"]}
+                    }
+                },
+                {
+                    "name": "View All Categories",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8081/api/categories", "protocol": "http", "host": ["localhost"], "port": "8081", "path": ["api", "categories"]}
+                    }
+                },
+                {
+                    "name": "View All Registered Users",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8080/user-service/api/admin/users", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["user-service", "api", "admin", "users"]}
+                    }
+                },
+                {
+                    "name": "View All Transaction History (Bookings)",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8082/api/bookings", "protocol": "http", "host": ["localhost"], "port": "8082", "path": ["api", "bookings"]}
+                    }
+                },
+                {
+                    "name": "View System Stats",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8080/user-service/api/admin/stats", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["user-service", "api", "admin", "stats"]}
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Service Provider Operations",
+            "item": [
+                {
+                    "name": "Register Provider",
+                    "request": {
+                        "method": "POST",
+                        "header": [{"key": "Content-Type", "value": "application/json"}],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"username\": \"your_provider_name\",\n    \"password\": \"your_password\",\n    \"profession\": \"Plumber\"\n}"
+                        },
+                        "url": {"raw": "http://localhost:8080/user-service/api/users/register/provider", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["user-service", "api", "users", "register", "provider"]}
+                    }
+                },
+                {
+                    "name": "Provider Login",
+                    "request": {
+                        "method": "POST",
+                        "header": [{"key": "Content-Type", "value": "application/json"}],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"username\": \"your_provider_name\",\n    \"password\": \"your_password\"\n}"
+                        },
+                        "url": {"raw": "http://localhost:8080/user-service/api/users/login", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["user-service", "api", "users", "login"]}
+                    }
+                },
+                {
+                    "name": "Create Service Offer",
+                    "request": {
+                        "method": "POST",
+                        "header": [{"key": "Content-Type", "value": "application/json"}],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"providerId\": 1,\n    \"categoryId\": 1,\n    \"description\": \"Your service description here\",\n    \"price\": 80.00,\n    \"availableDate\": \"2026-05-15\"\n}"
+                        },
+                        "url": {"raw": "http://localhost:8081/api/offers", "protocol": "http", "host": ["localhost"], "port": "8081", "path": ["api", "offers"]}
+                    }
+                },
+                {
+                    "name": "View My Offers (Provider)",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8081/api/offers/provider/{{providerId}}", "protocol": "http", "host": ["localhost"], "port": "8081", "path": ["api", "offers", "provider", "{{providerId}}"]}
+                    }
+                },
+                {
+                    "name": "Update Offer (Price & Date)",
+                    "request": {
+                        "method": "PUT",
+                        "header": [{"key": "Content-Type", "value": "application/json"}],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"price\": 90.00,\n    \"availableDate\": \"2026-05-20\"\n}"
+                        },
+                        "url": {"raw": "http://localhost:8081/api/offers/{{offerId}}", "protocol": "http", "host": ["localhost"], "port": "8081", "path": ["api", "offers", "{{offerId}}"]}
+                    }
+                },
+                {
+                    "name": "View Completed Services (Provider)",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8081/api/offers/provider/{{providerId}}/completed", "protocol": "http", "host": ["localhost"], "port": "8081", "path": ["api", "offers", "provider", "{{providerId}}", "completed"]}
+                    }
+                },
+                {
+                    "name": "View My Bookings (Provider)",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8082/api/bookings/provider/{{providerId}}", "protocol": "http", "host": ["localhost"], "port": "8082", "path": ["api", "bookings", "provider", "{{providerId}}"]}
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Customer Operations",
+            "item": [
+                {
+                    "name": "Register Customer",
+                    "request": {
+                        "method": "POST",
+                        "header": [{"key": "Content-Type", "value": "application/json"}],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"username\": \"your_customer_name\",\n    \"password\": \"your_password\",\n    \"initialBalance\": 200.00\n}"
+                        },
+                        "url": {"raw": "http://localhost:8080/user-service/api/users/register/customer", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["user-service", "api", "users", "register", "customer"]}
+                    }
+                },
+                {
+                    "name": "Customer Login",
+                    "request": {
+                        "method": "POST",
+                        "header": [{"key": "Content-Type", "value": "application/json"}],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"username\": \"your_customer_name\",\n    \"password\": \"your_password\"\n}"
+                        },
+                        "url": {"raw": "http://localhost:8080/user-service/api/users/login", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["user-service", "api", "users", "login"]}
+                    }
+                },
+                {
+                    "name": "View Wallet Balance",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8080/user-service/api/users/{{userId}}/wallet", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["user-service", "api", "users", "{{userId}}", "wallet"]}
+                    }
+                },
+                {
+                    "name": "Add Funds to Wallet",
+                    "request": {
+                        "method": "POST",
+                        "header": [{"key": "Content-Type", "value": "application/json"}],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"amount\": 100.00\n}"
+                        },
+                        "url": {"raw": "http://localhost:8080/user-service/api/users/{{userId}}/wallet/add", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["user-service", "api", "users", "{{userId}}", "wallet", "add"]}
+                    }
+                },
+                {
+                    "name": "Browse Services by Category",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8081/api/offers?categoryId={{categoryId}}", "protocol": "http", "host": ["localhost"], "port": "8081", "path": ["api", "offers"], "query": [{"key": "categoryId", "value": "{{categoryId}}"}]}
+                    }
+                },
+                {
+                    "name": "Book a Service",
+                    "request": {
+                        "method": "POST",
+                        "header": [{"key": "Content-Type", "value": "application/json"}],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"customerId\": 1,\n    \"offerId\": 1\n}"
+                        },
+                        "url": {"raw": "http://localhost:8082/api/bookings", "protocol": "http", "host": ["localhost"], "port": "8082", "path": ["api", "bookings"]}
+                    }
+                },
+                {
+                    "name": "View My Bookings (Customer)",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8082/api/bookings/customer/{{customerId}}", "protocol": "http", "host": ["localhost"], "port": "8082", "path": ["api", "bookings", "customer", "{{customerId}}"]}
+                    }
+                },
+                {
+                    "name": "Get User by ID",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8080/user-service/api/users/{{userId}}", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["user-service", "api", "users", "{{userId}}"]}
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Notifications (Async via RabbitMQ)",
+            "item": [
+                {
+                    "name": "Get Notifications for User",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8083/api/notifications/user/{{userId}}", "protocol": "http", "host": ["localhost"], "port": "8083", "path": ["api", "notifications", "user", "{{userId}}"]}
+                    }
+                },
+                {
+                    "name": "Get Unread Notifications",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8083/api/notifications/user/{{userId}}/unread", "protocol": "http", "host": ["localhost"], "port": "8083", "path": ["api", "notifications", "user", "{{userId}}", "unread"]}
+                    }
+                },
+                {
+                    "name": "Mark Notification as Read",
+                    "request": {
+                        "method": "PUT",
+                        "url": {"raw": "http://localhost:8083/api/notifications/{{notificationId}}/read", "protocol": "http", "host": ["localhost"], "port": "8083", "path": ["api", "notifications", "{{notificationId}}", "read"]}
+                    }
+                },
+                {
+                    "name": "Get Notifications by Type (CUSTOMER/PROVIDER/ADMIN)",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8083/api/notifications/type/{{userType}}", "protocol": "http", "host": ["localhost"], "port": "8083", "path": ["api", "notifications", "type", "{{userType}}"]}
+                    }
+                },
+                {
+                    "name": "Get All Notifications",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8083/api/notifications", "protocol": "http", "host": ["localhost"], "port": "8083", "path": ["api", "notifications"]}
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Service Requests (Team of 3 Feature)",
+            "item": [
+                {
+                    "name": "Create Service Request (Customer)",
+                    "request": {
+                        "method": "POST",
+                        "header": [{"key": "Content-Type", "value": "application/json"}],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"customerId\": 1,\n    \"categoryId\": 1,\n    \"maxPrice\": 100.00,\n    \"requiredDate\": \"2026-05-15\"\n}"
+                        },
+                        "url": {"raw": "http://localhost:8082/api/service-requests", "protocol": "http", "host": ["localhost"], "port": "8082", "path": ["api", "service-requests"]}
+                    }
+                },
+                {
+                    "name": "Provider Accepts Service Request",
+                    "request": {
+                        "method": "POST",
+                        "header": [{"key": "Content-Type", "value": "application/json"}],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\n    \"providerId\": 1\n}"
+                        },
+                        "url": {"raw": "http://localhost:8082/api/service-requests/{{requestId}}/accept", "protocol": "http", "host": ["localhost"], "port": "8082", "path": ["api", "service-requests", "{{requestId}}", "accept"]}
+                    }
+                },
+                {
+                    "name": "View Customer's Service Requests",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8082/api/service-requests/customer/{{customerId}}", "protocol": "http", "host": ["localhost"], "port": "8082", "path": ["api", "service-requests", "customer", "{{customerId}}"]}
+                    }
+                },
+                {
+                    "name": "View Matched Requests for Provider",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8082/api/service-requests/provider/{{providerId}}", "protocol": "http", "host": ["localhost"], "port": "8082", "path": ["api", "service-requests", "provider", "{{providerId}}"]}
+                    }
+                },
+                {
+                    "name": "View All Matched Requests",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8082/api/service-requests/matched", "protocol": "http", "host": ["localhost"], "port": "8082", "path": ["api", "service-requests", "matched"]}
+                    }
+                },
+                {
+                    "name": "View All Service Requests",
+                    "request": {
+                        "method": "GET",
+                        "url": {"raw": "http://localhost:8082/api/service-requests", "protocol": "http", "host": ["localhost"], "port": "8082", "path": ["api", "service-requests"]}
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+com\marketplace\booking\model\Booking.class
+com\marketplace\booking\BookingServiceApplication.class
+com\marketplace\booking\service\BookingOrchestrationService.class
+com\marketplace\booking\config\RabbitMQConfig.class
+com\marketplace\booking\model\BookingStatus.class
+com\marketplace\booking\controller\BookingController.class
+com\marketplace\booking\dto\ServiceRequestDTO.class
+com\marketplace\booking\model\ServiceRequestStatus.class
+com\marketplace\booking\service\ServiceRequestService.class
+com\marketplace\booking\repository\BookingRepository.class
+com\marketplace\booking\controller\ServiceRequestController.class
+com\marketplace\booking\messaging\BookingEventPublisher.class
+com\marketplace\booking\repository\ServiceRequestRepository.class
+com\marketplace\booking\config\AppConfig.class
+com\marketplace\booking\model\ServiceRequest.class
+com\marketplace\booking\dto\BookingRequest.class

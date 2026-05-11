@@ -1,0 +1,9 @@
+com\marketplace\catalog\model\ServiceOffer.class
+com\marketplace\catalog\service\CatalogService.class
+com\marketplace\catalog\repository\ServiceOfferRepository.class
+com\marketplace\catalog\repository\ServiceCategoryRepository.class
+com\marketplace\catalog\ServiceCatalogApplication.class
+com\marketplace\catalog\model\OfferStatus.class
+com\marketplace\catalog\controller\CategoryController.class
+com\marketplace\catalog\model\ServiceCategory.class
+com\marketplace\catalog\controller\ServiceOfferController.class

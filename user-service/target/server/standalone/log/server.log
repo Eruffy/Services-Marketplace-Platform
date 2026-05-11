@@ -1,0 +1,808 @@
+2026-05-08 17:57:00,509 INFO  [org.jboss.modules] (main) JBoss Modules version 2.1.6.Final
+2026-05-08 17:57:01,371 INFO  [org.jboss.msc] (main) JBoss MSC version 1.5.5.Final
+2026-05-08 17:57:01,381 INFO  [org.jboss.threads] (main) JBoss Threads version 2.4.0.Final
+2026-05-08 17:57:01,520 INFO  [org.jboss.as] (MSC service thread 1-2) WFLYSRV0049: WildFly 35.0.1.Final (WildFly Core 27.0.1.Final) starting
+2026-05-08 17:57:01,522 DEBUG [org.jboss.as.config] (MSC service thread 1-2) Configured system properties:
+	[Standalone] = 
+	file.encoding = UTF-8
+	file.separator = \
+	java.awt.headless = true
+	java.class.path = C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\jboss-modules.jar
+	java.class.version = 69.0
+	java.home = C:\Program Files\Java\jdk-25
+	java.io.tmpdir = C:\Users\ABDULR~1\AppData\Local\Temp\
+	java.library.path = C:\Program Files\Java\jdk-25\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Program Files\swipl\bin;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Users\Abdulrahman Hossam\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\Abdulrahman Hossam\AppData\Local\Programs\Python\Python313\;C:\Users\Abdulrahman Hossam\AppData\Local\Microsoft\WindowsApps;C:\Users\Abdulrahman Hossam\.dotnet\tools;C:\Users\Abdulrahman Hossam\AppData\Roaming\npm;C:\Program Files (x86)\heroku\bin;C:\Program Files\JetBrains\IntelliJ I;C:\Users\Abdulrahman Hossam\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Abdulrahman Hossam\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.2_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\Abdulrahman Hossam\AppData\Local\Programs\Antigravity\bin;.
+	java.net.preferIPv4Stack = true
+	java.runtime.name = Java(TM) SE Runtime Environment
+	java.runtime.version = 25.0.1+8-LTS-27
+	java.specification.name = Java Platform API Specification
+	java.specification.vendor = Oracle Corporation
+	java.specification.version = 25
+	java.util.logging.manager = org.jboss.logmanager.LogManager
+	java.vendor = Oracle Corporation
+	java.vendor.url = https://java.oracle.com/
+	java.vendor.url.bug = https://bugreport.java.com/bugreport/
+	java.version = 25.0.1
+	java.version.date = 2025-10-21
+	java.vm.compressedOopsMode = 32-bit
+	java.vm.info = mixed mode, sharing
+	java.vm.name = Java HotSpot(TM) 64-Bit Server VM
+	java.vm.specification.name = Java Virtual Machine Specification
+	java.vm.specification.vendor = Oracle Corporation
+	java.vm.specification.version = 25
+	java.vm.vendor = Oracle Corporation
+	java.vm.version = 25.0.1+8-LTS-27
+	javax.management.builder.initial = org.jboss.as.jmx.PluggableMBeanServerBuilder
+	jboss.home.dir = C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server
+	jboss.host.name = abdulrahman
+	jboss.node.name = abdulrahman
+	jboss.qualified.host.name = abdulrahman
+	jboss.server.base.dir = C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone
+	jboss.server.config.dir = C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\configuration
+	jboss.server.data.dir = C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\data
+	jboss.server.log.dir = C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\log
+	jboss.server.name = abdulrahman
+	jboss.server.persist.config = true
+	jboss.server.temp.dir = C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\tmp
+	jdk.debug = release
+	line.separator = 
+
+	logging.configuration = file:C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\configuration\logging.properties
+	module.path = C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\modules
+	native.encoding = Cp1256
+	org.jboss.boot.log.file = C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\log\server.log
+	org.jboss.resolver.warning = true
+	os.arch = amd64
+	os.name = Windows 11
+	os.version = 10.0
+	path.separator = ;
+	stderr.encoding = cp720
+	stdin.encoding = Cp1256
+	stdout.encoding = cp720
+	sun.arch.data.model = 64
+	sun.boot.library.path = C:\Program Files\Java\jdk-25\bin
+	sun.cpu.endian = little
+	sun.cpu.isalist = amd64
+	sun.io.unicode.encoding = UnicodeLittle
+	sun.java.command = C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\jboss-modules.jar -mp C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\modules org.jboss.as.standalone -c=standalone.xml
+	sun.java.launcher = SUN_STANDARD
+	sun.jnu.encoding = Cp1256
+	sun.management.compiler = HotSpot 64-Bit Tiered Compilers
+	sun.os.patch.level = 
+	user.country = US
+	user.dir = C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service
+	user.home = C:\Users\Abdulrahman Hossam
+	user.language = en
+	user.name = Abdulrahman Hossam
+	user.script = 
+	user.timezone = Africa/Cairo
+	user.variant = 
+2026-05-08 17:57:01,524 DEBUG [org.jboss.as.config] (MSC service thread 1-2) VM Arguments: -D[Standalone] -Xms64m -Xmx512m -Djava.net.preferIPv4Stack=true -Djava.awt.headless=true --add-exports=java.base/sun.nio.ch=ALL-UNNAMED --add-exports=jdk.unsupported/sun.misc=ALL-UNNAMED --add-exports=java.base/sun.nio.ch=ALL-UNNAMED --add-exports=jdk.unsupported/sun.reflect=ALL-UNNAMED --add-exports=jdk.unsupported/sun.misc=ALL-UNNAMED --add-modules=java.se --add-exports=java.desktop/sun.awt=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.ldap=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.url.ldap=ALL-UNNAMED --add-exports=java.naming/com.sun.jndi.url.ldaps=ALL-UNNAMED --add-exports=jdk.naming.dns/com.sun.jndi.dns=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.security=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.management/javax.management=ALL-UNNAMED --add-opens=java.naming/javax.naming=ALL-UNNAMED --add-modules=java.se -Djboss.home.dir=C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server -Djboss.server.base.dir=C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone -Djboss.server.log.dir=C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\log -Djboss.server.config.dir=C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\configuration -Dorg.jboss.boot.log.file=C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\log\server.log -Dlogging.configuration=file:C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\configuration\logging.properties 
+2026-05-08 17:57:02,558 INFO  [org.wildfly.security] (Controller Boot Thread) ELY00001: WildFly Elytron version 2.6.0.Final
+2026-05-08 17:57:03,095 INFO  [org.jboss.as.server] (Controller Boot Thread) WFLYSRV0039: Creating http management service using socket-binding (management-http)
+2026-05-08 17:57:03,109 INFO  [org.xnio] (MSC service thread 1-7) XNIO version 3.8.16.Final
+2026-05-08 17:57:03,116 INFO  [org.xnio.nio] (MSC service thread 1-7) XNIO NIO Implementation Version 3.8.16.Final
+2026-05-08 17:57:03,172 INFO  [org.wildfly.extension.microprofile.config.smallrye] (ServerService Thread Pool -- 65) WFLYCONF0001: Activating MicroProfile Config Subsystem
+2026-05-08 17:57:03,172 INFO  [org.wildfly.extension.microprofile.jwt.smallrye] (ServerService Thread Pool -- 66) WFLYJWT0001: Activating MicroProfile JWT Subsystem
+2026-05-08 17:57:03,169 INFO  [org.wildfly.extension.health] (ServerService Thread Pool -- 54) WFLYHEALTH0001: Activating Base Health Subsystem
+2026-05-08 17:57:03,171 INFO  [org.wildfly.extension.elytron.oidc._private] (ServerService Thread Pool -- 53) WFLYOIDC0001: Activating WildFly Elytron OIDC Subsystem
+2026-05-08 17:57:03,178 INFO  [org.jboss.as.clustering.infinispan] (ServerService Thread Pool -- 55) WFLYCLINF0001: Activating Infinispan subsystem.
+2026-05-08 17:57:03,189 WARN  [org.jboss.as.txn] (ServerService Thread Pool -- 74) WFLYTX0013: The node-identifier attribute on the /subsystem=transactions is set to the default value. This is a danger for environments running multiple servers. Please make sure the attribute value is unique.
+2026-05-08 17:57:03,208 INFO  [org.wildfly.extension.metrics] (ServerService Thread Pool -- 64) WFLYMETRICS0001: Activating Base Metrics Subsystem
+2026-05-08 17:57:03,209 INFO  [org.jboss.as.jsf] (ServerService Thread Pool -- 62) WFLYJSF0007: Activated the following Jakarta Server Faces Implementations: [main]
+2026-05-08 17:57:03,215 INFO  [org.jboss.as.naming] (ServerService Thread Pool -- 67) WFLYNAM0001: Activating Naming Subsystem
+2026-05-08 17:57:03,215 INFO  [org.jboss.as.connector.subsystems.datasources] (ServerService Thread Pool -- 44) WFLYJCA0004: Deploying JDBC-compliant driver class org.h2.Driver (version 2.2)
+2026-05-08 17:57:03,234 INFO  [org.jboss.as.connector] (MSC service thread 1-6) WFLYJCA0009: Starting Jakarta Connectors Subsystem (WildFly/IronJacamar 3.0.10.Final)
+2026-05-08 17:57:03,234 INFO  [org.jboss.as.webservices] (ServerService Thread Pool -- 76) WFLYWS0002: Activating WebServices Extension
+2026-05-08 17:57:03,246 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-8) WFLYJCA0018: Started Driver service with driver-name = h2
+2026-05-08 17:57:03,262 INFO  [org.wildfly.extension.io] (ServerService Thread Pool -- 56) WFLYIO001: Worker 'default' has auto-configured to 24 IO threads with 192 max task threads based on your 12 available processors
+2026-05-08 17:57:03,298 INFO  [org.jboss.as.jaxrs] (ServerService Thread Pool -- 57) WFLYRS0016: RESTEasy version 6.2.11.Final
+2026-05-08 17:57:03,321 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-4) WFLYUT0003: Undertow 2.3.18.Final starting
+2026-05-08 17:57:03,375 INFO  [org.jboss.remoting] (MSC service thread 1-1) JBoss Remoting version 5.0.30.Final
+2026-05-08 17:57:03,351 WARN  [org.wildfly.extension.elytron] (MSC service thread 1-3) WFLYELY00023: KeyStore file 'C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\configuration\application.keystore' does not exist. Used blank.
+2026-05-08 17:57:03,380 INFO  [org.jboss.as.naming] (MSC service thread 1-4) WFLYNAM0003: Starting Naming Service
+2026-05-08 17:57:03,392 INFO  [org.jboss.as.mail.extension] (MSC service thread 1-7) WFLYMAIL0001: Bound mail session [java:jboss/mail/Default]
+2026-05-08 17:57:03,396 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 75) WFLYUT0014: Creating file handler for path 'C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server/welcome-content' with options [directory-listing: 'false', follow-symlink: 'false', case-sensitive: 'true', safe-symlink-paths: '[]']
+2026-05-08 17:57:03,445 WARN  [org.wildfly.extension.elytron] (MSC service thread 1-1) WFLYELY01084: KeyStore C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\configuration\application.keystore not found, it will be auto-generated on first use with a self-signed certificate for host localhost
+2026-05-08 17:57:03,517 INFO  [org.jboss.as.ejb3] (MSC service thread 1-3) WFLYEJB0482: Strict pool mdb-strict-max-pool is using a max instance size of 48 (per class), which is derived from the number of CPUs on this host.
+2026-05-08 17:57:03,518 INFO  [org.jboss.as.ejb3] (MSC service thread 1-7) WFLYEJB0481: Strict pool slsb-strict-max-pool is using a max instance size of 192 (per class), which is derived from thread worker pool sizing.
+2026-05-08 17:57:03,526 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-4) WFLYUT0012: Started server default-server.
+2026-05-08 17:57:03,673 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-7) Queuing requests.
+2026-05-08 17:57:03,679 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-7) WFLYUT0018: Host default-host starting
+2026-05-08 17:57:03,682 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-4) WFLYUT0006: Undertow HTTP listener default listening on 127.0.0.1:8080
+2026-05-08 17:57:03,828 INFO  [org.jboss.as.server.deployment.scanner] (MSC service thread 1-3) WFLYDS0013: Started FileSystemDeploymentService for directory C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\deployments
+2026-05-08 17:57:03,879 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-1) WFLYUT0006: Undertow HTTPS listener https listening on 127.0.0.1:8443
+2026-05-08 17:57:03,884 INFO  [org.jboss.as.ejb3] (MSC service thread 1-6) WFLYEJB0493: Jakarta Enterprise Beans subsystem suspension complete
+2026-05-08 17:57:03,975 INFO  [org.jboss.as.connector.subsystems.datasources] (MSC service thread 1-6) WFLYJCA0001: Bound data source [java:jboss/datasources/ExampleDS]
+2026-05-08 17:57:04,061 INFO  [org.jboss.ws.common.management] (MSC service thread 1-1) JBWS022052: Starting JBossWS 7.3.1.Final (Apache CXF 4.0.6) 
+2026-05-08 17:57:04,270 INFO  [org.jboss.as.server] (Controller Boot Thread) WFLYSRV0212: Resuming server
+2026-05-08 17:57:04,312 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0060: Http management interface listening on http://127.0.0.1:9990/management
+2026-05-08 17:57:04,321 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0051: Admin console listening on http://127.0.0.1:9990
+2026-05-08 17:57:04,340 INFO  [org.jboss.as] (Controller Boot Thread) WFLYSRV0025: WildFly 35.0.1.Final (WildFly Core 27.0.1.Final) started in 4311ms - Started 326 of 541 services (323 services are lazy, passive or on-demand) - Server configuration file in use: standalone.xml - Minimum feature stability level: community
+2026-05-08 17:57:04,449 INFO  [org.jboss.as.repository] (management-handler-thread - 1) WFLYDR0001: Content added at location C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service\target\server\standalone\data\content\ed\60a02b0ae34c06b6ed9518d590ec1c2eb97a5f\content
+2026-05-08 17:57:04,502 INFO  [org.jboss.as.server.deployment] (MSC service thread 1-5) WFLYSRV0027: Starting deployment of "user-service.war" (runtime-name: "user-service.war")
+2026-05-08 17:57:05,262 INFO  [org.jboss.as.jpa] (MSC service thread 1-5) WFLYJPA0002: Read persistence.xml for UserPU
+2026-05-08 17:57:05,411 INFO  [org.jipijapa] (MSC service thread 1-3) JIPIORMV6020260: Second level cache enabled for user-service.war#UserPU
+2026-05-08 17:57:05,581 INFO  [org.jboss.weld.deployer] (MSC service thread 1-2) WFLYWELD0003: Processing weld deployment user-service.war
+2026-05-08 17:57:05,891 INFO  [org.hibernate.validator.internal.util.Version] (MSC service thread 1-2) HV000001: Hibernate Validator 8.0.2.Final
+2026-05-08 17:57:06,065 INFO  [org.jboss.as.ejb3.deployment] (MSC service thread 1-2) WFLYEJB0473: JNDI bindings for session bean named 'UserServiceBean' in deployment unit 'deployment "user-service.war"' are as follows:
+
+	java:global/user-service/UserServiceBean!com.marketplace.user.ejb.UserServiceBean
+	java:app/user-service/UserServiceBean!com.marketplace.user.ejb.UserServiceBean
+	java:module/UserServiceBean!com.marketplace.user.ejb.UserServiceBean
+	java:global/user-service/UserServiceBean
+	java:app/user-service/UserServiceBean
+	java:module/UserServiceBean
+
+2026-05-08 17:57:06,066 INFO  [org.jboss.as.ejb3.deployment] (MSC service thread 1-2) WFLYEJB0473: JNDI bindings for session bean named 'AdminServiceBean' in deployment unit 'deployment "user-service.war"' are as follows:
+
+	java:global/user-service/AdminServiceBean!com.marketplace.user.ejb.AdminServiceBean
+	java:app/user-service/AdminServiceBean!com.marketplace.user.ejb.AdminServiceBean
+	java:module/AdminServiceBean!com.marketplace.user.ejb.AdminServiceBean
+	java:global/user-service/AdminServiceBean
+	java:app/user-service/AdminServiceBean
+	java:module/AdminServiceBean
+
+2026-05-08 17:57:06,140 INFO  [org.infinispan.CONTAINER] (ServerService Thread Pool -- 78) ISPN000556: Starting user marshaller 'org.wildfly.clustering.cache.infinispan.marshalling.UserMarshaller'
+2026-05-08 17:57:06,393 INFO  [org.jipijapa] (MSC service thread 1-1) JIPIORMV6020260: Second level cache enabled for user-service.war#UserPU
+2026-05-08 17:57:06,510 INFO  [org.jboss.weld.Version] (MSC service thread 1-1) WELD-000900: 5.1.4 (Final)
+2026-05-08 17:57:06,767 INFO  [org.jboss.as.clustering.infinispan] (ServerService Thread Pool -- 78) Started hibernate cache container
+2026-05-08 17:57:06,775 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 78) WFLYJPA0010: Starting Persistence Unit (phase 1 of 2) Service 'user-service.war#UserPU'
+2026-05-08 17:57:06,796 INFO  [org.hibernate.jpa.internal.util.LogHelper] (ServerService Thread Pool -- 78) HHH000204: Processing PersistenceUnitInfo [name: UserPU]
+2026-05-08 17:57:06,884 INFO  [org.hibernate.Version] (ServerService Thread Pool -- 78) HHH000412: Hibernate ORM core version 6.6.3.Final
+2026-05-08 17:57:07,246 WARN  [org.hibernate.orm.deprecation] (ServerService Thread Pool -- 78) HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-08 17:57:07,262 INFO  [org.hibernate.orm.connections.pooling] (ServerService Thread Pool -- 78) HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'org.jboss.as.connector.subsystems.datasources.WildFlyDataSource@117af8d']
+	Database driver: undefined/unknown
+	Database version: 2.2.224
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-08 17:57:07,269 INFO  [org.hibernate.cache.internal.RegionFactoryInitiator] (ServerService Thread Pool -- 78) HHH000025: Second-level cache region factory [org.infinispan.hibernate.cache.v62.InfinispanRegionFactory]
+2026-05-08 17:57:07,343 INFO  [org.hibernate.envers.boot.internal.EnversServiceImpl] (ServerService Thread Pool -- 78) Envers integration enabled? : true
+2026-05-08 17:57:07,586 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 78) WFLYJPA0010: Starting Persistence Unit (phase 2 of 2) Service 'user-service.war#UserPU'
+2026-05-08 17:57:09,348 INFO  [stdout] (ServerService Thread Pool -- 78) Hibernate: 
+2026-05-08 17:57:09,349 INFO  [stdout] (ServerService Thread Pool -- 78)     create table users (
+2026-05-08 17:57:09,349 INFO  [stdout] (ServerService Thread Pool -- 78)         id bigint generated by default as identity,
+2026-05-08 17:57:09,349 INFO  [stdout] (ServerService Thread Pool -- 78)         password varchar(255) not null,
+2026-05-08 17:57:09,349 INFO  [stdout] (ServerService Thread Pool -- 78)         profession varchar(255),
+2026-05-08 17:57:09,350 INFO  [stdout] (ServerService Thread Pool -- 78)         role enum ('ADMIN','CUSTOMER','PROVIDER') not null,
+2026-05-08 17:57:09,350 INFO  [stdout] (ServerService Thread Pool -- 78)         username varchar(255) not null,
+2026-05-08 17:57:09,350 INFO  [stdout] (ServerService Thread Pool -- 78)         walletBalance numeric(10,2),
+2026-05-08 17:57:09,350 INFO  [stdout] (ServerService Thread Pool -- 78)         primary key (id)
+2026-05-08 17:57:09,351 INFO  [stdout] (ServerService Thread Pool -- 78)     )
+2026-05-08 17:57:09,375 INFO  [stdout] (ServerService Thread Pool -- 78) Hibernate: 
+2026-05-08 17:57:09,375 INFO  [stdout] (ServerService Thread Pool -- 78)     alter table if exists users 
+2026-05-08 17:57:09,378 INFO  [stdout] (ServerService Thread Pool -- 78)        drop constraint if exists UKr43af9ap4edm43mmtq01oddj6
+2026-05-08 17:57:09,379 INFO  [stdout] (ServerService Thread Pool -- 78) Hibernate: 
+2026-05-08 17:57:09,380 INFO  [stdout] (ServerService Thread Pool -- 78)     alter table if exists users 
+2026-05-08 17:57:09,380 INFO  [stdout] (ServerService Thread Pool -- 78)        add constraint UKr43af9ap4edm43mmtq01oddj6 unique (username)
+2026-05-08 17:57:10,097 INFO  [stdout] (ServerService Thread Pool -- 78) Hibernate: 
+2026-05-08 17:57:10,097 INFO  [stdout] (ServerService Thread Pool -- 78)     select
+2026-05-08 17:57:10,098 INFO  [stdout] (ServerService Thread Pool -- 78)         count(u1_0.id) 
+2026-05-08 17:57:10,098 INFO  [stdout] (ServerService Thread Pool -- 78)     from
+2026-05-08 17:57:10,098 INFO  [stdout] (ServerService Thread Pool -- 78)         users u1_0
+2026-05-08 17:57:10,131 INFO  [stdout] (ServerService Thread Pool -- 78) [AdminServiceBean] Singleton initialized. Total users in system: 0
+2026-05-08 17:57:10,536 INFO  [org.jboss.resteasy.resteasy_jaxrs.i18n] (ServerService Thread Pool -- 78) RESTEASY002225: Deploying jakarta.ws.rs.core.Application: class com.marketplace.user.rest.RestApplication
+2026-05-08 17:57:10,607 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 78) WFLYUT0021: Registered web context: '/user-service' for server 'default-server'
+2026-05-08 17:57:10,683 INFO  [org.jboss.as.server] (management-handler-thread - 1) WFLYSRV0010: Deployed "user-service.war" (runtime-name : "user-service.war")
+2026-05-08 17:58:34,667 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 17:58:34,681 INFO  [stdout] (default task-1)     select
+2026-05-08 17:58:34,698 INFO  [stdout] (default task-1)         count(u1_0.id) 
+2026-05-08 17:58:34,699 INFO  [stdout] (default task-1)     from
+2026-05-08 17:58:34,700 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 17:58:34,701 INFO  [stdout] (default task-1)     where
+2026-05-08 17:58:34,703 INFO  [stdout] (default task-1)         u1_0.role='CUSTOMER'
+2026-05-08 17:58:34,731 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 17:58:34,739 INFO  [stdout] (default task-1)     select
+2026-05-08 17:58:34,740 INFO  [stdout] (default task-1)         count(u1_0.id) 
+2026-05-08 17:58:34,746 INFO  [stdout] (default task-1)     from
+2026-05-08 17:58:34,747 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 17:58:34,748 INFO  [stdout] (default task-1)     where
+2026-05-08 17:58:34,749 INFO  [stdout] (default task-1)         u1_0.role='PROVIDER'
+2026-05-08 17:59:27,071 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 17:59:27,073 INFO  [stdout] (default task-1)     select
+2026-05-08 17:59:27,073 INFO  [stdout] (default task-1)         u1_0.id,
+2026-05-08 17:59:27,073 INFO  [stdout] (default task-1)         u1_0.password,
+2026-05-08 17:59:27,074 INFO  [stdout] (default task-1)         u1_0.profession,
+2026-05-08 17:59:27,074 INFO  [stdout] (default task-1)         u1_0.role,
+2026-05-08 17:59:27,074 INFO  [stdout] (default task-1)         u1_0.username,
+2026-05-08 17:59:27,075 INFO  [stdout] (default task-1)         u1_0.walletBalance 
+2026-05-08 17:59:27,075 INFO  [stdout] (default task-1)     from
+2026-05-08 17:59:27,075 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 17:59:27,076 INFO  [stdout] (default task-1)     where
+2026-05-08 17:59:27,076 INFO  [stdout] (default task-1)         u1_0.username=?
+2026-05-08 17:59:27,142 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 17:59:27,143 INFO  [stdout] (default task-1)     insert 
+2026-05-08 17:59:27,143 INFO  [stdout] (default task-1)     into
+2026-05-08 17:59:27,143 INFO  [stdout] (default task-1)         users
+2026-05-08 17:59:27,144 INFO  [stdout] (default task-1)         (password, profession, role, username, walletBalance, id) 
+2026-05-08 17:59:27,144 INFO  [stdout] (default task-1)     values
+2026-05-08 17:59:27,145 INFO  [stdout] (default task-1)         (?, ?, ?, ?, ?, default)
+2026-05-08 18:00:59,721 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:00:59,723 INFO  [stdout] (default task-1)     select
+2026-05-08 18:00:59,723 INFO  [stdout] (default task-1)         u1_0.id,
+2026-05-08 18:00:59,723 INFO  [stdout] (default task-1)         u1_0.password,
+2026-05-08 18:00:59,723 INFO  [stdout] (default task-1)         u1_0.profession,
+2026-05-08 18:00:59,724 INFO  [stdout] (default task-1)         u1_0.role,
+2026-05-08 18:00:59,724 INFO  [stdout] (default task-1)         u1_0.username,
+2026-05-08 18:00:59,724 INFO  [stdout] (default task-1)         u1_0.walletBalance 
+2026-05-08 18:00:59,724 INFO  [stdout] (default task-1)     from
+2026-05-08 18:00:59,724 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:00:59,725 INFO  [stdout] (default task-1)     where
+2026-05-08 18:00:59,728 INFO  [stdout] (default task-1)         u1_0.username=?
+2026-05-08 18:00:59,736 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:00:59,737 INFO  [stdout] (default task-1)     insert 
+2026-05-08 18:00:59,737 INFO  [stdout] (default task-1)     into
+2026-05-08 18:00:59,739 INFO  [stdout] (default task-1)         users
+2026-05-08 18:00:59,739 INFO  [stdout] (default task-1)         (password, profession, role, username, walletBalance, id) 
+2026-05-08 18:00:59,739 INFO  [stdout] (default task-1)     values
+2026-05-08 18:00:59,739 INFO  [stdout] (default task-1)         (?, ?, ?, ?, ?, default)
+2026-05-08 18:00:59,744 WARN  [org.hibernate.engine.jdbc.spi.SqlExceptionHelper] (default task-1) SQL Error: 22001, SQLState: 22001
+2026-05-08 18:00:59,745 ERROR [org.hibernate.engine.jdbc.spi.SqlExceptionHelper] (default task-1) Value too long for column "WALLETBALANCE NUMERIC(10, 2)": "200000000.00 (11)"; SQL statement:
+insert into users (password,profession,role,username,walletBalance,id) values (?,?,?,?,?,default) [22001-224]
+2026-05-08 18:00:59,756 ERROR [org.jboss.as.ejb3.invocation] (default task-1) WFLYEJB0034: Jakarta Enterprise Beans Invocation failed on component UserServiceBean for method public com.marketplace.user.model.User com.marketplace.user.ejb.UserServiceBean.registerCustomer(java.lang.String,java.lang.String,java.math.BigDecimal): jakarta.ejb.EJBException: org.hibernate.exception.DataException: could not execute statement [Value too long for column "WALLETBALANCE NUMERIC(10, 2)": "200000000.00 (11)"; SQL statement:
+insert into users (password,profession,role,username,walletBalance,id) values (?,?,?,?,?,default) [22001-224]] [insert into users (password,profession,role,username,walletBalance,id) values (?,?,?,?,?,default)]
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.tx.CMTTxInterceptor.invokeInOurTx(CMTTxInterceptor.java:251)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.tx.CMTTxInterceptor.required(CMTTxInterceptor.java:373)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.tx.CMTTxInterceptor.processInvocation(CMTTxInterceptor.java:143)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext$Invocation.proceed(InterceptorContext.java:509)
+	at org.jboss.weld.core@5.1.4.Final//org.jboss.weld.module.ejb.AbstractEJBRequestScopeActivationInterceptor.aroundInvoke(AbstractEJBRequestScopeActivationInterceptor.java:78)
+	at org.jboss.as.weld.common@35.0.1.Final//org.jboss.as.weld.ejb.EjbRequestScopeActivationInterceptor.processInvocation(EjbRequestScopeActivationInterceptor.java:72)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.interceptors.CurrentInvocationContextInterceptor.processInvocation(CurrentInvocationContextInterceptor.java:24)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.invocationmetrics.WaitTimeInterceptor.processInvocation(WaitTimeInterceptor.java:30)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.security.IdentityOutflowInterceptor.processInvocation(IdentityOutflowInterceptor.java:56)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.security.SecurityDomainInterceptor.processInvocation(SecurityDomainInterceptor.java:27)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.deployment.processors.StartupAwaitInterceptor.processInvocation(StartupAwaitInterceptor.java:27)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.interceptors.ShutDownInterceptorFactory$1.processInvocation(ShutDownInterceptorFactory.java:47)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.interceptors.LoggingInterceptor.processInvocation(LoggingInterceptor.java:50)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.NamespaceContextInterceptor.processInvocation(NamespaceContextInterceptor.java:33)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.ContextClassLoaderInterceptor.processInvocation(ContextClassLoaderInterceptor.java:60)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.run(InterceptorContext.java:438)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.manager.WildFlySecurityManager.doChecked(WildFlySecurityManager.java:633)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.AccessCheckingInterceptor.processInvocation(AccessCheckingInterceptor.java:57)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.ChainedInterceptor.processInvocation(ChainedInterceptor.java:53)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.ViewService$View.invoke(ViewService.java:181)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.ViewDescription$1.processInvocation(ViewDescription.java:174)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.security.IdentityInterceptor.lambda$processInvocation$0(IdentityInterceptor.java:30)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.auth.server.SecurityIdentity.runAsFunctionEx(SecurityIdentity.java:421)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.auth.server.Scoped.runAsFunctionEx(Scoped.java:161)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.auth.server.Scoped.runAsSupplierEx(Scoped.java:229)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.security.IdentityInterceptor.processInvocation(IdentityInterceptor.java:30)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.ChainedInterceptor.processInvocation(ChainedInterceptor.java:53)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.ProxyInvocationHandler.invoke(ProxyInvocationHandler.java:64)
+	at deployment.user-service.war//com.marketplace.user.ejb.UserServiceBean$$$view1.registerCustomer(Unknown Source)
+	at deployment.user-service.war//com.marketplace.user.rest.UserResource.registerCustomer(UserResource.java:34)
+	at deployment.user-service.war//com.marketplace.user.rest.UserResource$Proxy$_$$_WeldClientProxy.registerCustomer(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.MethodInjectorImpl.invoke(MethodInjectorImpl.java:154)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.MethodInjectorImpl.invoke(MethodInjectorImpl.java:118)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.internalInvokeOnTarget(ResourceMethodInvoker.java:560)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.invokeOnTargetAfterFilter(ResourceMethodInvoker.java:452)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.lambda$invokeOnTarget$2(ResourceMethodInvoker.java:413)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.interception.jaxrs.PreMatchContainerRequestContext.filter(PreMatchContainerRequestContext.java:321)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.invokeOnTarget(ResourceMethodInvoker.java:415)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.invoke(ResourceMethodInvoker.java:378)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.invoke(ResourceMethodInvoker.java:356)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.invoke(ResourceMethodInvoker.java:70)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.SynchronousDispatcher.invoke(SynchronousDispatcher.java:429)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.SynchronousDispatcher.lambda$invoke$4(SynchronousDispatcher.java:240)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.SynchronousDispatcher.lambda$preprocess$0(SynchronousDispatcher.java:154)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.interception.jaxrs.PreMatchContainerRequestContext.filter(PreMatchContainerRequestContext.java:321)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.SynchronousDispatcher.preprocess(SynchronousDispatcher.java:157)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.SynchronousDispatcher.invoke(SynchronousDispatcher.java:229)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.plugins.server.servlet.ServletContainerDispatcher.service(ServletContainerDispatcher.java:222)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.plugins.server.servlet.HttpServletDispatcher.service(HttpServletDispatcher.java:55)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.plugins.server.servlet.HttpServletDispatcher.service(HttpServletDispatcher.java:51)
+	at jakarta.servlet.api@6.0.0//jakarta.servlet.http.HttpServlet.service(HttpServlet.java:614)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletHandler.handleRequest(ServletHandler.java:74)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.security.ServletSecurityRoleHandler.handleRequest(ServletSecurityRoleHandler.java:62)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletChain$1.handleRequest(ServletChain.java:68)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletDispatchingHandler.handleRequest(ServletDispatchingHandler.java:36)
+	at org.wildfly.security.elytron-web.undertow-server@4.1.0.Final//org.wildfly.elytron.web.undertow.server.ElytronRunAsHandler.lambda$handleRequest$1(ElytronRunAsHandler.java:68)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.auth.server.FlexibleIdentityAssociation.runAsFunctionEx(FlexibleIdentityAssociation.java:103)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.auth.server.Scoped.runAsFunctionEx(Scoped.java:161)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.auth.server.Scoped.runAs(Scoped.java:73)
+	at org.wildfly.security.elytron-web.undertow-server@4.1.0.Final//org.wildfly.elytron.web.undertow.server.ElytronRunAsHandler.handleRequest(ElytronRunAsHandler.java:67)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.RedirectDirHandler.handleRequest(RedirectDirHandler.java:68)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.security.SSLInformationAssociationHandler.handleRequest(SSLInformationAssociationHandler.java:117)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.security.ServletAuthenticationCallHandler.handleRequest(ServletAuthenticationCallHandler.java:57)
+	at io.undertow.core@2.3.18.Final//io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.core@2.3.18.Final//io.undertow.security.handlers.AbstractConfidentialityHandler.handleRequest(AbstractConfidentialityHandler.java:46)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.security.ServletConfidentialityConstraintHandler.handleRequest(ServletConfidentialityConstraintHandler.java:64)
+	at io.undertow.core@2.3.18.Final//io.undertow.security.handlers.AbstractSecurityContextAssociationHandler.handleRequest(AbstractSecurityContextAssociationHandler.java:43)
+	at org.wildfly.security.elytron-web.undertow-server-servlet@4.1.0.Final//org.wildfly.elytron.web.undertow.server.servlet.CleanUpHandler.handleRequest(CleanUpHandler.java:38)
+	at io.undertow.core@2.3.18.Final//io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.security.jacc.JACCContextIdHandler.handleRequest(JACCContextIdHandler.java:44)
+	at io.undertow.core@2.3.18.Final//io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.deployment.GlobalRequestControllerHandler.handleRequest(GlobalRequestControllerHandler.java:51)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.SendErrorPageHandler.handleRequest(SendErrorPageHandler.java:52)
+	at io.undertow.core@2.3.18.Final//io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletInitialHandler.handleFirstRequest(ServletInitialHandler.java:276)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:135)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:132)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.core.ServletRequestContextThreadSetupAction$1.call(ServletRequestContextThreadSetupAction.java:48)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.core.ContextClassLoaderSetupAction$1.call(ContextClassLoaderSetupAction.java:43)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1421)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1421)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1421)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1421)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1421)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletInitialHandler.dispatchRequest(ServletInitialHandler.java:256)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletInitialHandler$1.handleRequest(ServletInitialHandler.java:101)
+	at io.undertow.core@2.3.18.Final//io.undertow.server.Connectors.executeRootHandler(Connectors.java:395)
+	at io.undertow.core@2.3.18.Final//io.undertow.server.HttpServerExchange$1.run(HttpServerExchange.java:861)
+	at org.jboss.threads@2.4.0.Final//org.jboss.threads.ContextClassLoaderSavingRunnable.run(ContextClassLoaderSavingRunnable.java:35)
+	at org.jboss.threads@2.4.0.Final//org.jboss.threads.EnhancedQueueExecutor.safeRun(EnhancedQueueExecutor.java:1990)
+	at org.jboss.threads@2.4.0.Final//org.jboss.threads.EnhancedQueueExecutor$ThreadBody.doRunTask(EnhancedQueueExecutor.java:1486)
+	at org.jboss.threads@2.4.0.Final//org.jboss.threads.EnhancedQueueExecutor$ThreadBody.run(EnhancedQueueExecutor.java:1377)
+	at org.jboss.xnio@3.8.16.Final//org.xnio.XnioWorker$WorkerThreadFactory$1$1.run(XnioWorker.java:1282)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.hibernate.exception.DataException: could not execute statement [Value too long for column "WALLETBALANCE NUMERIC(10, 2)": "200000000.00 (11)"; SQL statement:
+insert into users (password,profession,role,username,walletBalance,id) values (?,?,?,?,?,default) [22001-224]] [insert into users (password,profession,role,username,walletBalance,id) values (?,?,?,?,?,default)]
+	at org.hibernate@6.6.3.Final//org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:55)
+	at org.hibernate@6.6.3.Final//org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate@6.6.3.Final//org.hibernate.id.insert.GetGeneratedKeysDelegate.performMutation(GetGeneratedKeysDelegate.java:116)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:47)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:55)
+	at org.hibernate@6.6.3.Final//org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.doStaticInserts(InsertCoordinatorStandard.java:194)
+	at org.hibernate@6.6.3.Final//org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.coordinateInsert(InsertCoordinatorStandard.java:132)
+	at org.hibernate@6.6.3.Final//org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.insert(InsertCoordinatorStandard.java:95)
+	at org.hibernate@6.6.3.Final//org.hibernate.action.internal.EntityIdentityInsertAction.execute(EntityIdentityInsertAction.java:85)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.spi.ActionQueue.execute(ActionQueue.java:682)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.spi.ActionQueue.addResolvedEntityInsertAction(ActionQueue.java:293)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.spi.ActionQueue.addInsertAction(ActionQueue.java:274)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.spi.ActionQueue.addAction(ActionQueue.java:324)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.AbstractSaveEventListener.addInsertAction(AbstractSaveEventListener.java:393)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.AbstractSaveEventListener.performSaveOrReplicate(AbstractSaveEventListener.java:307)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.AbstractSaveEventListener.performSave(AbstractSaveEventListener.java:223)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:136)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.DefaultPersistEventListener.entityIsTransient(DefaultPersistEventListener.java:177)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.DefaultPersistEventListener.persist(DefaultPersistEventListener.java:95)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:79)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:55)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate@6.6.3.Final//org.hibernate.internal.SessionImpl.firePersist(SessionImpl.java:761)
+	at org.hibernate@6.6.3.Final//org.hibernate.internal.SessionImpl.persist(SessionImpl.java:745)
+	at org.jboss.as.jpa@35.0.1.Final//org.jboss.as.jpa.container.AbstractEntityManager.persist(AbstractEntityManager.java:566)
+	at deployment.user-service.war//com.marketplace.user.ejb.UserServiceBean.registerCustomer(UserServiceBean.java:27)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.ManagedReferenceMethodInterceptor.processInvocation(ManagedReferenceMethodInterceptor.java:35)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext$Invocation.proceed(InterceptorContext.java:509)
+	at org.jboss.as.weld.common@35.0.1.Final//org.jboss.as.weld.interceptors.Jsr299BindingsInterceptor.delegateInterception(Jsr299BindingsInterceptor.java:62)
+	at org.jboss.as.weld.common@35.0.1.Final//org.jboss.as.weld.interceptors.Jsr299BindingsInterceptor.doMethodInterception(Jsr299BindingsInterceptor.java:72)
+	at org.jboss.as.weld.common@35.0.1.Final//org.jboss.as.weld.interceptors.Jsr299BindingsInterceptor.processInvocation(Jsr299BindingsInterceptor.java:85)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.interceptors.UserInterceptorFactory$1.processInvocation(UserInterceptorFactory.java:46)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.invocationmetrics.ExecutionTimeInterceptor.processInvocation(ExecutionTimeInterceptor.java:26)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.jpa@35.0.1.Final//org.jboss.as.jpa.interceptor.SBInvocationInterceptor.processInvocation(SBInvocationInterceptor.java:30)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.wildfly.concurrency@35.0.1.Final//org.jboss.as.ee.concurrent.ConcurrentContextInterceptor.processInvocation(ConcurrentContextInterceptor.java:28)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InitialInterceptor.processInvocation(InitialInterceptor.java:40)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.ChainedInterceptor.processInvocation(ChainedInterceptor.java:53)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.interceptors.ComponentDispatcherInterceptor.processInvocation(ComponentDispatcherInterceptor.java:35)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.pool.PooledInstanceInterceptor.processInvocation(PooledInstanceInterceptor.java:34)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.interceptors.AdditionalSetupInterceptor.processInvocation(AdditionalSetupInterceptor.java:39)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.tx.CMTTxInterceptor.invokeInOurTx(CMTTxInterceptor.java:237)
+	... 109 more
+Caused by: org.h2.jdbc.JdbcSQLDataException: Value too long for column "WALLETBALANCE NUMERIC(10, 2)": "200000000.00 (11)"; SQL statement:
+insert into users (password,profession,role,username,walletBalance,id) values (?,?,?,?,?,default) [22001-224]
+	at com.h2database.h2@2.2.224//org.h2.message.DbException.getJdbcSQLException(DbException.java:518)
+	at com.h2database.h2@2.2.224//org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at com.h2database.h2@2.2.224//org.h2.message.DbException.get(DbException.java:223)
+	at com.h2database.h2@2.2.224//org.h2.message.DbException.getValueTooLongException(DbException.java:334)
+	at com.h2database.h2@2.2.224//org.h2.value.Value.getValueTooLongException(Value.java:2594)
+	at com.h2database.h2@2.2.224//org.h2.value.Value.convertToNumeric(Value.java:1724)
+	at com.h2database.h2@2.2.224//org.h2.value.Value.convertTo(Value.java:1160)
+	at com.h2database.h2@2.2.224//org.h2.value.Value.convertForAssignTo(Value.java:1113)
+	at com.h2database.h2@2.2.224//org.h2.table.Column.validateConvertUpdateSequence(Column.java:369)
+	at com.h2database.h2@2.2.224//org.h2.table.Table.convertInsertRow(Table.java:936)
+	at com.h2database.h2@2.2.224//org.h2.command.dml.Insert.insertRows(Insert.java:167)
+	at com.h2database.h2@2.2.224//org.h2.command.dml.Insert.update(Insert.java:135)
+	at com.h2database.h2@2.2.224//org.h2.command.CommandContainer.executeUpdateWithGeneratedKeys(CommandContainer.java:242)
+	at com.h2database.h2@2.2.224//org.h2.command.CommandContainer.update(CommandContainer.java:163)
+	at com.h2database.h2@2.2.224//org.h2.command.Command.executeUpdate(Command.java:256)
+	at com.h2database.h2@2.2.224//org.h2.jdbc.JdbcPreparedStatement.executeUpdateInternal(JdbcPreparedStatement.java:216)
+	at com.h2database.h2@2.2.224//org.h2.jdbc.JdbcPreparedStatement.executeUpdate(JdbcPreparedStatement.java:174)
+	at org.jboss.ironjacamar.jdbcadapters@3.0.10.Final//org.jboss.jca.adapters.jdbc.WrappedPreparedStatement.executeUpdate(WrappedPreparedStatement.java:537)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	... 159 more
+
+2026-05-08 18:00:59,768 ERROR [org.jboss.resteasy.core.providerfactory.DefaultExceptionMapper] (default task-1) RESTEASY002375: Error processing request POST /user-service/api/users/register/customer - com.marketplace.user.rest.UserResource.registerCustomer: org.hibernate.exception.DataException: could not execute statement [Value too long for column "WALLETBALANCE NUMERIC(10, 2)": "200000000.00 (11)"; SQL statement:
+insert into users (password,profession,role,username,walletBalance,id) values (?,?,?,?,?,default) [22001-224]] [insert into users (password,profession,role,username,walletBalance,id) values (?,?,?,?,?,default)]
+	at org.hibernate@6.6.3.Final//org.hibernate.exception.internal.SQLExceptionTypeDelegate.convert(SQLExceptionTypeDelegate.java:55)
+	at org.hibernate@6.6.3.Final//org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:58)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate@6.6.3.Final//org.hibernate.id.insert.GetGeneratedKeysDelegate.performMutation(GetGeneratedKeysDelegate.java:116)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:47)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:55)
+	at org.hibernate@6.6.3.Final//org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.doStaticInserts(InsertCoordinatorStandard.java:194)
+	at org.hibernate@6.6.3.Final//org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.coordinateInsert(InsertCoordinatorStandard.java:132)
+	at org.hibernate@6.6.3.Final//org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.insert(InsertCoordinatorStandard.java:95)
+	at org.hibernate@6.6.3.Final//org.hibernate.action.internal.EntityIdentityInsertAction.execute(EntityIdentityInsertAction.java:85)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.spi.ActionQueue.execute(ActionQueue.java:682)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.spi.ActionQueue.addResolvedEntityInsertAction(ActionQueue.java:293)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.spi.ActionQueue.addInsertAction(ActionQueue.java:274)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.spi.ActionQueue.addAction(ActionQueue.java:324)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.AbstractSaveEventListener.addInsertAction(AbstractSaveEventListener.java:393)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.AbstractSaveEventListener.performSaveOrReplicate(AbstractSaveEventListener.java:307)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.AbstractSaveEventListener.performSave(AbstractSaveEventListener.java:223)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:136)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.DefaultPersistEventListener.entityIsTransient(DefaultPersistEventListener.java:177)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.DefaultPersistEventListener.persist(DefaultPersistEventListener.java:95)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:79)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:55)
+	at org.hibernate@6.6.3.Final//org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate@6.6.3.Final//org.hibernate.internal.SessionImpl.firePersist(SessionImpl.java:761)
+	at org.hibernate@6.6.3.Final//org.hibernate.internal.SessionImpl.persist(SessionImpl.java:745)
+	at org.jboss.as.jpa@35.0.1.Final//org.jboss.as.jpa.container.AbstractEntityManager.persist(AbstractEntityManager.java:566)
+	at deployment.user-service.war//com.marketplace.user.ejb.UserServiceBean.registerCustomer(UserServiceBean.java:27)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.ManagedReferenceMethodInterceptor.processInvocation(ManagedReferenceMethodInterceptor.java:35)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext$Invocation.proceed(InterceptorContext.java:509)
+	at org.jboss.as.weld.common@35.0.1.Final//org.jboss.as.weld.interceptors.Jsr299BindingsInterceptor.delegateInterception(Jsr299BindingsInterceptor.java:62)
+	at org.jboss.as.weld.common@35.0.1.Final//org.jboss.as.weld.interceptors.Jsr299BindingsInterceptor.doMethodInterception(Jsr299BindingsInterceptor.java:72)
+	at org.jboss.as.weld.common@35.0.1.Final//org.jboss.as.weld.interceptors.Jsr299BindingsInterceptor.processInvocation(Jsr299BindingsInterceptor.java:85)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.interceptors.UserInterceptorFactory$1.processInvocation(UserInterceptorFactory.java:46)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.invocationmetrics.ExecutionTimeInterceptor.processInvocation(ExecutionTimeInterceptor.java:26)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.jpa@35.0.1.Final//org.jboss.as.jpa.interceptor.SBInvocationInterceptor.processInvocation(SBInvocationInterceptor.java:30)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.wildfly.concurrency@35.0.1.Final//org.jboss.as.ee.concurrent.ConcurrentContextInterceptor.processInvocation(ConcurrentContextInterceptor.java:28)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InitialInterceptor.processInvocation(InitialInterceptor.java:40)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.ChainedInterceptor.processInvocation(ChainedInterceptor.java:53)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.interceptors.ComponentDispatcherInterceptor.processInvocation(ComponentDispatcherInterceptor.java:35)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.pool.PooledInstanceInterceptor.processInvocation(PooledInstanceInterceptor.java:34)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.interceptors.AdditionalSetupInterceptor.processInvocation(AdditionalSetupInterceptor.java:39)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.tx.CMTTxInterceptor.invokeInOurTx(CMTTxInterceptor.java:237)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.tx.CMTTxInterceptor.required(CMTTxInterceptor.java:373)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.tx.CMTTxInterceptor.processInvocation(CMTTxInterceptor.java:143)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext$Invocation.proceed(InterceptorContext.java:509)
+	at org.jboss.weld.core@5.1.4.Final//org.jboss.weld.module.ejb.AbstractEJBRequestScopeActivationInterceptor.aroundInvoke(AbstractEJBRequestScopeActivationInterceptor.java:78)
+	at org.jboss.as.weld.common@35.0.1.Final//org.jboss.as.weld.ejb.EjbRequestScopeActivationInterceptor.processInvocation(EjbRequestScopeActivationInterceptor.java:72)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.interceptors.CurrentInvocationContextInterceptor.processInvocation(CurrentInvocationContextInterceptor.java:24)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.invocationmetrics.WaitTimeInterceptor.processInvocation(WaitTimeInterceptor.java:30)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.security.IdentityOutflowInterceptor.processInvocation(IdentityOutflowInterceptor.java:56)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.security.SecurityDomainInterceptor.processInvocation(SecurityDomainInterceptor.java:27)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.deployment.processors.StartupAwaitInterceptor.processInvocation(StartupAwaitInterceptor.java:27)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.interceptors.ShutDownInterceptorFactory$1.processInvocation(ShutDownInterceptorFactory.java:47)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.component.interceptors.LoggingInterceptor.processInvocation(LoggingInterceptor.java:50)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.NamespaceContextInterceptor.processInvocation(NamespaceContextInterceptor.java:33)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.ContextClassLoaderInterceptor.processInvocation(ContextClassLoaderInterceptor.java:60)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.run(InterceptorContext.java:438)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.manager.WildFlySecurityManager.doChecked(WildFlySecurityManager.java:633)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.AccessCheckingInterceptor.processInvocation(AccessCheckingInterceptor.java:57)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.ChainedInterceptor.processInvocation(ChainedInterceptor.java:53)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.ViewService$View.invoke(ViewService.java:181)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.ViewDescription$1.processInvocation(ViewDescription.java:174)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.security.IdentityInterceptor.lambda$processInvocation$0(IdentityInterceptor.java:30)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.auth.server.SecurityIdentity.runAsFunctionEx(SecurityIdentity.java:421)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.auth.server.Scoped.runAsFunctionEx(Scoped.java:161)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.auth.server.Scoped.runAsSupplierEx(Scoped.java:229)
+	at org.jboss.as.ejb3@35.0.1.Final//org.jboss.as.ejb3.security.IdentityInterceptor.processInvocation(IdentityInterceptor.java:30)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation@2.0.1.Final//org.jboss.invocation.ChainedInterceptor.processInvocation(ChainedInterceptor.java:53)
+	at org.jboss.as.ee@35.0.1.Final//org.jboss.as.ee.component.ProxyInvocationHandler.invoke(ProxyInvocationHandler.java:64)
+	at deployment.user-service.war//com.marketplace.user.ejb.UserServiceBean$$$view1.registerCustomer(Unknown Source)
+	at deployment.user-service.war//com.marketplace.user.rest.UserResource.registerCustomer(UserResource.java:34)
+	at deployment.user-service.war//com.marketplace.user.rest.UserResource$Proxy$_$$_WeldClientProxy.registerCustomer(Unknown Source)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.MethodInjectorImpl.invoke(MethodInjectorImpl.java:154)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.MethodInjectorImpl.invoke(MethodInjectorImpl.java:118)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.internalInvokeOnTarget(ResourceMethodInvoker.java:560)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.invokeOnTargetAfterFilter(ResourceMethodInvoker.java:452)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.lambda$invokeOnTarget$2(ResourceMethodInvoker.java:413)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.interception.jaxrs.PreMatchContainerRequestContext.filter(PreMatchContainerRequestContext.java:321)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.invokeOnTarget(ResourceMethodInvoker.java:415)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.invoke(ResourceMethodInvoker.java:378)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.invoke(ResourceMethodInvoker.java:356)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.ResourceMethodInvoker.invoke(ResourceMethodInvoker.java:70)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.SynchronousDispatcher.invoke(SynchronousDispatcher.java:429)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.SynchronousDispatcher.lambda$invoke$4(SynchronousDispatcher.java:240)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.SynchronousDispatcher.lambda$preprocess$0(SynchronousDispatcher.java:154)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.interception.jaxrs.PreMatchContainerRequestContext.filter(PreMatchContainerRequestContext.java:321)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.SynchronousDispatcher.preprocess(SynchronousDispatcher.java:157)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.core.SynchronousDispatcher.invoke(SynchronousDispatcher.java:229)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.plugins.server.servlet.ServletContainerDispatcher.service(ServletContainerDispatcher.java:222)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.plugins.server.servlet.HttpServletDispatcher.service(HttpServletDispatcher.java:55)
+	at org.jboss.resteasy.resteasy-core@6.2.11.Final//org.jboss.resteasy.plugins.server.servlet.HttpServletDispatcher.service(HttpServletDispatcher.java:51)
+	at jakarta.servlet.api@6.0.0//jakarta.servlet.http.HttpServlet.service(HttpServlet.java:614)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletHandler.handleRequest(ServletHandler.java:74)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.security.ServletSecurityRoleHandler.handleRequest(ServletSecurityRoleHandler.java:62)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletChain$1.handleRequest(ServletChain.java:68)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletDispatchingHandler.handleRequest(ServletDispatchingHandler.java:36)
+	at org.wildfly.security.elytron-web.undertow-server@4.1.0.Final//org.wildfly.elytron.web.undertow.server.ElytronRunAsHandler.lambda$handleRequest$1(ElytronRunAsHandler.java:68)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.auth.server.FlexibleIdentityAssociation.runAsFunctionEx(FlexibleIdentityAssociation.java:103)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.auth.server.Scoped.runAsFunctionEx(Scoped.java:161)
+	at org.wildfly.security.elytron-base@2.6.0.Final//org.wildfly.security.auth.server.Scoped.runAs(Scoped.java:73)
+	at org.wildfly.security.elytron-web.undertow-server@4.1.0.Final//org.wildfly.elytron.web.undertow.server.ElytronRunAsHandler.handleRequest(ElytronRunAsHandler.java:67)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.RedirectDirHandler.handleRequest(RedirectDirHandler.java:68)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.security.SSLInformationAssociationHandler.handleRequest(SSLInformationAssociationHandler.java:117)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.security.ServletAuthenticationCallHandler.handleRequest(ServletAuthenticationCallHandler.java:57)
+	at io.undertow.core@2.3.18.Final//io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.core@2.3.18.Final//io.undertow.security.handlers.AbstractConfidentialityHandler.handleRequest(AbstractConfidentialityHandler.java:46)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.security.ServletConfidentialityConstraintHandler.handleRequest(ServletConfidentialityConstraintHandler.java:64)
+	at io.undertow.core@2.3.18.Final//io.undertow.security.handlers.AbstractSecurityContextAssociationHandler.handleRequest(AbstractSecurityContextAssociationHandler.java:43)
+	at org.wildfly.security.elytron-web.undertow-server-servlet@4.1.0.Final//org.wildfly.elytron.web.undertow.server.servlet.CleanUpHandler.handleRequest(CleanUpHandler.java:38)
+	at io.undertow.core@2.3.18.Final//io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.security.jacc.JACCContextIdHandler.handleRequest(JACCContextIdHandler.java:44)
+	at io.undertow.core@2.3.18.Final//io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.deployment.GlobalRequestControllerHandler.handleRequest(GlobalRequestControllerHandler.java:51)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.SendErrorPageHandler.handleRequest(SendErrorPageHandler.java:52)
+	at io.undertow.core@2.3.18.Final//io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletInitialHandler.handleFirstRequest(ServletInitialHandler.java:276)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:135)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:132)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.core.ServletRequestContextThreadSetupAction$1.call(ServletRequestContextThreadSetupAction.java:48)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.core.ContextClassLoaderSetupAction$1.call(ContextClassLoaderSetupAction.java:43)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1421)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1421)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1421)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1421)
+	at org.wildfly.extension.undertow@35.0.1.Final//org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1421)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletInitialHandler.dispatchRequest(ServletInitialHandler.java:256)
+	at io.undertow.servlet@2.3.18.Final//io.undertow.servlet.handlers.ServletInitialHandler$1.handleRequest(ServletInitialHandler.java:101)
+	at io.undertow.core@2.3.18.Final//io.undertow.server.Connectors.executeRootHandler(Connectors.java:395)
+	at io.undertow.core@2.3.18.Final//io.undertow.server.HttpServerExchange$1.run(HttpServerExchange.java:861)
+	at org.jboss.threads@2.4.0.Final//org.jboss.threads.ContextClassLoaderSavingRunnable.run(ContextClassLoaderSavingRunnable.java:35)
+	at org.jboss.threads@2.4.0.Final//org.jboss.threads.EnhancedQueueExecutor.safeRun(EnhancedQueueExecutor.java:1990)
+	at org.jboss.threads@2.4.0.Final//org.jboss.threads.EnhancedQueueExecutor$ThreadBody.doRunTask(EnhancedQueueExecutor.java:1486)
+	at org.jboss.threads@2.4.0.Final//org.jboss.threads.EnhancedQueueExecutor$ThreadBody.run(EnhancedQueueExecutor.java:1377)
+	at org.jboss.xnio@3.8.16.Final//org.xnio.XnioWorker$WorkerThreadFactory$1$1.run(XnioWorker.java:1282)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: org.h2.jdbc.JdbcSQLDataException: Value too long for column "WALLETBALANCE NUMERIC(10, 2)": "200000000.00 (11)"; SQL statement:
+insert into users (password,profession,role,username,walletBalance,id) values (?,?,?,?,?,default) [22001-224]
+	at com.h2database.h2@2.2.224//org.h2.message.DbException.getJdbcSQLException(DbException.java:518)
+	at com.h2database.h2@2.2.224//org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at com.h2database.h2@2.2.224//org.h2.message.DbException.get(DbException.java:223)
+	at com.h2database.h2@2.2.224//org.h2.message.DbException.getValueTooLongException(DbException.java:334)
+	at com.h2database.h2@2.2.224//org.h2.value.Value.getValueTooLongException(Value.java:2594)
+	at com.h2database.h2@2.2.224//org.h2.value.Value.convertToNumeric(Value.java:1724)
+	at com.h2database.h2@2.2.224//org.h2.value.Value.convertTo(Value.java:1160)
+	at com.h2database.h2@2.2.224//org.h2.value.Value.convertForAssignTo(Value.java:1113)
+	at com.h2database.h2@2.2.224//org.h2.table.Column.validateConvertUpdateSequence(Column.java:369)
+	at com.h2database.h2@2.2.224//org.h2.table.Table.convertInsertRow(Table.java:936)
+	at com.h2database.h2@2.2.224//org.h2.command.dml.Insert.insertRows(Insert.java:167)
+	at com.h2database.h2@2.2.224//org.h2.command.dml.Insert.update(Insert.java:135)
+	at com.h2database.h2@2.2.224//org.h2.command.CommandContainer.executeUpdateWithGeneratedKeys(CommandContainer.java:242)
+	at com.h2database.h2@2.2.224//org.h2.command.CommandContainer.update(CommandContainer.java:163)
+	at com.h2database.h2@2.2.224//org.h2.command.Command.executeUpdate(Command.java:256)
+	at com.h2database.h2@2.2.224//org.h2.jdbc.JdbcPreparedStatement.executeUpdateInternal(JdbcPreparedStatement.java:216)
+	at com.h2database.h2@2.2.224//org.h2.jdbc.JdbcPreparedStatement.executeUpdate(JdbcPreparedStatement.java:174)
+	at org.jboss.ironjacamar.jdbcadapters@3.0.10.Final//org.jboss.jca.adapters.jdbc.WrappedPreparedStatement.executeUpdate(WrappedPreparedStatement.java:537)
+	at org.hibernate@6.6.3.Final//org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	... 159 more
+
+2026-05-08 18:01:12,782 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:01:12,782 INFO  [stdout] (default task-1)     select
+2026-05-08 18:01:12,782 INFO  [stdout] (default task-1)         u1_0.id,
+2026-05-08 18:01:12,783 INFO  [stdout] (default task-1)         u1_0.password,
+2026-05-08 18:01:12,783 INFO  [stdout] (default task-1)         u1_0.profession,
+2026-05-08 18:01:12,783 INFO  [stdout] (default task-1)         u1_0.role,
+2026-05-08 18:01:12,783 INFO  [stdout] (default task-1)         u1_0.username,
+2026-05-08 18:01:12,783 INFO  [stdout] (default task-1)         u1_0.walletBalance 
+2026-05-08 18:01:12,783 INFO  [stdout] (default task-1)     from
+2026-05-08 18:01:12,783 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:01:12,783 INFO  [stdout] (default task-1)     where
+2026-05-08 18:01:12,783 INFO  [stdout] (default task-1)         u1_0.username=?
+2026-05-08 18:01:12,787 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:01:12,787 INFO  [stdout] (default task-1)     insert 
+2026-05-08 18:01:12,788 INFO  [stdout] (default task-1)     into
+2026-05-08 18:01:12,788 INFO  [stdout] (default task-1)         users
+2026-05-08 18:01:12,788 INFO  [stdout] (default task-1)         (password, profession, role, username, walletBalance, id) 
+2026-05-08 18:01:12,788 INFO  [stdout] (default task-1)     values
+2026-05-08 18:01:12,789 INFO  [stdout] (default task-1)         (?, ?, ?, ?, ?, default)
+2026-05-08 18:01:27,375 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:01:27,375 INFO  [stdout] (default task-1)     select
+2026-05-08 18:01:27,375 INFO  [stdout] (default task-1)         count(u1_0.id) 
+2026-05-08 18:01:27,375 INFO  [stdout] (default task-1)     from
+2026-05-08 18:01:27,375 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:01:27,376 INFO  [stdout] (default task-1)     where
+2026-05-08 18:01:27,376 INFO  [stdout] (default task-1)         u1_0.role='CUSTOMER'
+2026-05-08 18:01:27,378 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:01:27,378 INFO  [stdout] (default task-1)     select
+2026-05-08 18:01:27,378 INFO  [stdout] (default task-1)         count(u1_0.id) 
+2026-05-08 18:01:27,378 INFO  [stdout] (default task-1)     from
+2026-05-08 18:01:27,378 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:01:27,378 INFO  [stdout] (default task-1)     where
+2026-05-08 18:01:27,378 INFO  [stdout] (default task-1)         u1_0.role='PROVIDER'
+2026-05-08 18:01:39,511 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:01:39,512 INFO  [stdout] (default task-1)     select
+2026-05-08 18:01:39,512 INFO  [stdout] (default task-1)         count(u1_0.id) 
+2026-05-08 18:01:39,512 INFO  [stdout] (default task-1)     from
+2026-05-08 18:01:39,512 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:01:39,512 INFO  [stdout] (default task-1)     where
+2026-05-08 18:01:39,512 INFO  [stdout] (default task-1)         u1_0.role='CUSTOMER'
+2026-05-08 18:01:39,514 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:01:39,514 INFO  [stdout] (default task-1)     select
+2026-05-08 18:01:39,514 INFO  [stdout] (default task-1)         count(u1_0.id) 
+2026-05-08 18:01:39,514 INFO  [stdout] (default task-1)     from
+2026-05-08 18:01:39,514 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:01:39,514 INFO  [stdout] (default task-1)     where
+2026-05-08 18:01:39,514 INFO  [stdout] (default task-1)         u1_0.role='PROVIDER'
+2026-05-08 18:02:06,562 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:02:06,562 INFO  [stdout] (default task-1)     select
+2026-05-08 18:02:06,562 INFO  [stdout] (default task-1)         u1_0.id,
+2026-05-08 18:02:06,562 INFO  [stdout] (default task-1)         u1_0.password,
+2026-05-08 18:02:06,564 INFO  [stdout] (default task-1)         u1_0.profession,
+2026-05-08 18:02:06,564 INFO  [stdout] (default task-1)         u1_0.role,
+2026-05-08 18:02:06,564 INFO  [stdout] (default task-1)         u1_0.username,
+2026-05-08 18:02:06,564 INFO  [stdout] (default task-1)         u1_0.walletBalance 
+2026-05-08 18:02:06,564 INFO  [stdout] (default task-1)     from
+2026-05-08 18:02:06,564 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:02:06,565 INFO  [stdout] (default task-1)     where
+2026-05-08 18:02:06,565 INFO  [stdout] (default task-1)         u1_0.username=?
+2026-05-08 18:07:34,013 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:07:34,013 INFO  [stdout] (default task-1)     select
+2026-05-08 18:07:34,013 INFO  [stdout] (default task-1)         u1_0.id,
+2026-05-08 18:07:34,013 INFO  [stdout] (default task-1)         u1_0.password,
+2026-05-08 18:07:34,013 INFO  [stdout] (default task-1)         u1_0.profession,
+2026-05-08 18:07:34,014 INFO  [stdout] (default task-1)         u1_0.role,
+2026-05-08 18:07:34,014 INFO  [stdout] (default task-1)         u1_0.username,
+2026-05-08 18:07:34,014 INFO  [stdout] (default task-1)         u1_0.walletBalance 
+2026-05-08 18:07:34,014 INFO  [stdout] (default task-1)     from
+2026-05-08 18:07:34,014 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:07:34,014 INFO  [stdout] (default task-1)     where
+2026-05-08 18:07:34,014 INFO  [stdout] (default task-1)         u1_0.id=?
+2026-05-08 18:07:48,904 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:07:48,904 INFO  [stdout] (default task-1)     select
+2026-05-08 18:07:48,904 INFO  [stdout] (default task-1)         u1_0.id,
+2026-05-08 18:07:48,904 INFO  [stdout] (default task-1)         u1_0.password,
+2026-05-08 18:07:48,904 INFO  [stdout] (default task-1)         u1_0.profession,
+2026-05-08 18:07:48,904 INFO  [stdout] (default task-1)         u1_0.role,
+2026-05-08 18:07:48,905 INFO  [stdout] (default task-1)         u1_0.username,
+2026-05-08 18:07:48,905 INFO  [stdout] (default task-1)         u1_0.walletBalance 
+2026-05-08 18:07:48,905 INFO  [stdout] (default task-1)     from
+2026-05-08 18:07:48,905 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:07:48,906 INFO  [stdout] (default task-1)     where
+2026-05-08 18:07:48,906 INFO  [stdout] (default task-1)         u1_0.id=?
+2026-05-08 18:08:52,392 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:08:52,392 INFO  [stdout] (default task-1)     select
+2026-05-08 18:08:52,392 INFO  [stdout] (default task-1)         u1_0.id,
+2026-05-08 18:08:52,392 INFO  [stdout] (default task-1)         u1_0.password,
+2026-05-08 18:08:52,392 INFO  [stdout] (default task-1)         u1_0.profession,
+2026-05-08 18:08:52,392 INFO  [stdout] (default task-1)         u1_0.role,
+2026-05-08 18:08:52,392 INFO  [stdout] (default task-1)         u1_0.username,
+2026-05-08 18:08:52,393 INFO  [stdout] (default task-1)         u1_0.walletBalance 
+2026-05-08 18:08:52,393 INFO  [stdout] (default task-1)     from
+2026-05-08 18:08:52,393 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:08:52,393 INFO  [stdout] (default task-1)     where
+2026-05-08 18:08:52,393 INFO  [stdout] (default task-1)         u1_0.id=?
+2026-05-08 18:09:13,641 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:09:13,641 INFO  [stdout] (default task-1)     select
+2026-05-08 18:09:13,641 INFO  [stdout] (default task-1)         u1_0.id,
+2026-05-08 18:09:13,641 INFO  [stdout] (default task-1)         u1_0.password,
+2026-05-08 18:09:13,641 INFO  [stdout] (default task-1)         u1_0.profession,
+2026-05-08 18:09:13,642 INFO  [stdout] (default task-1)         u1_0.role,
+2026-05-08 18:09:13,642 INFO  [stdout] (default task-1)         u1_0.username,
+2026-05-08 18:09:13,642 INFO  [stdout] (default task-1)         u1_0.walletBalance 
+2026-05-08 18:09:13,642 INFO  [stdout] (default task-1)     from
+2026-05-08 18:09:13,642 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:09:13,642 INFO  [stdout] (default task-1)     where
+2026-05-08 18:09:13,642 INFO  [stdout] (default task-1)         u1_0.id=?
+2026-05-08 18:09:13,651 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:09:13,653 INFO  [stdout] (default task-1)     select
+2026-05-08 18:09:13,653 INFO  [stdout] (default task-1)         u1_0.id,
+2026-05-08 18:09:13,653 INFO  [stdout] (default task-1)         u1_0.password,
+2026-05-08 18:09:13,653 INFO  [stdout] (default task-1)         u1_0.profession,
+2026-05-08 18:09:13,653 INFO  [stdout] (default task-1)         u1_0.role,
+2026-05-08 18:09:13,654 INFO  [stdout] (default task-1)         u1_0.username,
+2026-05-08 18:09:13,654 INFO  [stdout] (default task-1)         u1_0.walletBalance 
+2026-05-08 18:09:13,654 INFO  [stdout] (default task-1)     from
+2026-05-08 18:09:13,654 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:09:13,654 INFO  [stdout] (default task-1)     where
+2026-05-08 18:09:13,654 INFO  [stdout] (default task-1)         u1_0.id=?
+2026-05-08 18:09:13,663 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:09:13,663 INFO  [stdout] (default task-1)     select
+2026-05-08 18:09:13,663 INFO  [stdout] (default task-1)         u1_0.id,
+2026-05-08 18:09:13,664 INFO  [stdout] (default task-1)         u1_0.password,
+2026-05-08 18:09:13,664 INFO  [stdout] (default task-1)         u1_0.profession,
+2026-05-08 18:09:13,664 INFO  [stdout] (default task-1)         u1_0.role,
+2026-05-08 18:09:13,664 INFO  [stdout] (default task-1)         u1_0.username,
+2026-05-08 18:09:13,664 INFO  [stdout] (default task-1)         u1_0.walletBalance 
+2026-05-08 18:09:13,664 INFO  [stdout] (default task-1)     from
+2026-05-08 18:09:13,664 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:09:13,664 INFO  [stdout] (default task-1)     where
+2026-05-08 18:09:13,664 INFO  [stdout] (default task-1)         u1_0.id=?
+2026-05-08 18:09:13,698 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:09:13,698 INFO  [stdout] (default task-1)     select
+2026-05-08 18:09:13,698 INFO  [stdout] (default task-1)         u1_0.id,
+2026-05-08 18:09:13,698 INFO  [stdout] (default task-1)         u1_0.password,
+2026-05-08 18:09:13,698 INFO  [stdout] (default task-1)         u1_0.profession,
+2026-05-08 18:09:13,699 INFO  [stdout] (default task-1)         u1_0.role,
+2026-05-08 18:09:13,699 INFO  [stdout] (default task-1)         u1_0.username,
+2026-05-08 18:09:13,699 INFO  [stdout] (default task-1)         u1_0.walletBalance 
+2026-05-08 18:09:13,699 INFO  [stdout] (default task-1)     from
+2026-05-08 18:09:13,699 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:09:13,699 INFO  [stdout] (default task-1)     where
+2026-05-08 18:09:13,699 INFO  [stdout] (default task-1)         u1_0.id=?
+2026-05-08 18:09:13,711 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:09:13,711 INFO  [stdout] (default task-1)     update
+2026-05-08 18:09:13,712 INFO  [stdout] (default task-1)         users 
+2026-05-08 18:09:13,712 INFO  [stdout] (default task-1)     set
+2026-05-08 18:09:13,712 INFO  [stdout] (default task-1)         password=?,
+2026-05-08 18:09:13,712 INFO  [stdout] (default task-1)         profession=?,
+2026-05-08 18:09:13,713 INFO  [stdout] (default task-1)         role=?,
+2026-05-08 18:09:13,713 INFO  [stdout] (default task-1)         username=?,
+2026-05-08 18:09:13,713 INFO  [stdout] (default task-1)         walletBalance=? 
+2026-05-08 18:09:13,713 INFO  [stdout] (default task-1)     where
+2026-05-08 18:09:13,713 INFO  [stdout] (default task-1)         id=?
+2026-05-08 18:09:13,722 INFO  [stdout] (default task-1) Hibernate: 
+2026-05-08 18:09:13,722 INFO  [stdout] (default task-1)     select
+2026-05-08 18:09:13,722 INFO  [stdout] (default task-1)         u1_0.id,
+2026-05-08 18:09:13,722 INFO  [stdout] (default task-1)         u1_0.password,
+2026-05-08 18:09:13,722 INFO  [stdout] (default task-1)         u1_0.profession,
+2026-05-08 18:09:13,722 INFO  [stdout] (default task-1)         u1_0.role,
+2026-05-08 18:09:13,725 INFO  [stdout] (default task-1)         u1_0.username,
+2026-05-08 18:09:13,725 INFO  [stdout] (default task-1)         u1_0.walletBalance 
+2026-05-08 18:09:13,725 INFO  [stdout] (default task-1)     from
+2026-05-08 18:09:13,727 INFO  [stdout] (default task-1)         users u1_0 
+2026-05-08 18:09:13,727 INFO  [stdout] (default task-1)     where
+2026-05-08 18:09:13,727 INFO  [stdout] (default task-1)         u1_0.id=?
+2026-05-08 18:12:25,211 INFO  [org.jboss.as.server] (Thread-1) WFLYSRV0272: Suspending server
+2026-05-08 18:12:25,215 INFO  [org.jboss.as.ejb3] (Thread-1) WFLYEJB0493: Jakarta Enterprise Beans subsystem suspension complete
+2026-05-08 18:12:25,219 INFO  [org.jboss.as.server] (Thread-1) WFLYSRV0220: Server shutdown has been requested via an OS signal
+2026-05-08 18:12:25,228 INFO  [org.jboss.as.mail.extension] (MSC service thread 1-2) WFLYMAIL0002: Unbound mail session [java:jboss/mail/Default]
+2026-05-08 18:12:25,231 INFO  [org.wildfly.extension.undertow] (ServerService Thread Pool -- 82) WFLYUT0022: Unregistered web context: '/user-service' from server 'default-server'
+2026-05-08 18:12:25,236 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-4) WFLYUT0019: Host default-host stopping
+2026-05-08 18:12:25,241 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 81) WFLYJPA0011: Stopping Persistence Unit (phase 2 of 2) Service 'user-service.war#UserPU'
+2026-05-08 18:12:25,250 INFO  [org.jboss.as.jpa] (ServerService Thread Pool -- 81) WFLYJPA0011: Stopping Persistence Unit (phase 1 of 2) Service 'user-service.war#UserPU'
+2026-05-08 18:12:25,252 INFO  [org.jboss.as.connector.subsystems.datasources] (MSC service thread 1-2) WFLYJCA0010: Unbound data source [java:jboss/datasources/ExampleDS]
+2026-05-08 18:12:25,253 INFO  [org.jboss.as.connector.deployers.jdbc] (MSC service thread 1-8) WFLYJCA0019: Stopped Driver service with driver-name = h2
+2026-05-08 18:12:25,260 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-7) WFLYUT0008: Undertow HTTP listener default suspending
+2026-05-08 18:12:25,260 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-3) WFLYUT0008: Undertow HTTPS listener https suspending
+2026-05-08 18:12:25,261 INFO  [org.jboss.as.clustering.infinispan] (ServerService Thread Pool -- 81) Stopped hibernate cache container
+2026-05-08 18:12:25,266 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-7) WFLYUT0007: Undertow HTTP listener default stopped, was bound to 127.0.0.1:8080
+2026-05-08 18:12:25,267 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-3) WFLYUT0007: Undertow HTTPS listener https stopped, was bound to 127.0.0.1:8443
+2026-05-08 18:12:25,268 INFO  [org.wildfly.extension.undertow] (MSC service thread 1-4) WFLYUT0004: Undertow 2.3.18.Final stopping
+2026-05-08 18:12:25,280 INFO  [org.jboss.as.server.deployment] (MSC service thread 1-4) WFLYSRV0028: Stopped deployment user-service.war (runtime-name: user-service.war) in 57ms
+2026-05-08 18:12:25,287 INFO  [org.jboss.as] (MSC service thread 1-5) WFLYSRV0050: WildFly 35.0.1.Final (WildFly Core 27.0.1.Final) stopped in 65ms

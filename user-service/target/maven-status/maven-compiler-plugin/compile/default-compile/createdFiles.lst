@@ -1,0 +1,11 @@
+com\marketplace\user\ejb\AdminServiceBean.class
+com\marketplace\user\dto\ProviderRegistrationRequest.class
+com\marketplace\user\dto\WalletRequest.class
+com\marketplace\user\rest\RestApplication.class
+com\marketplace\user\rest\UserResource.class
+com\marketplace\user\ejb\UserServiceBean.class
+com\marketplace\user\model\User.class
+com\marketplace\user\model\UserRole.class
+com\marketplace\user\dto\CustomerRegistrationRequest.class
+com\marketplace\user\rest\AdminResource.class
+com\marketplace\user\dto\LoginRequest.class

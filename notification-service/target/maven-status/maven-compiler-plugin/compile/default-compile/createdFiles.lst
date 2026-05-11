@@ -1,0 +1,7 @@
+com\marketplace\notification\messaging\NotificationConsumer.class
+com\marketplace\notification\repository\NotificationRepository.class
+com\marketplace\notification\config\RabbitMQConfig.class
+com\marketplace\notification\service\NotificationService.class
+com\marketplace\notification\NotificationServiceApplication.class
+com\marketplace\notification\model\Notification.class
+com\marketplace\notification\controller\NotificationController.class

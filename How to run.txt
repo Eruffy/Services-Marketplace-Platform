@@ -1,0 +1,30 @@
+### Step 1: Start RabbitMQ
+```powershell
+cd "C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform"
+docker-compose up -d
+```
+
+### Step 2: Start User Service (EJB on WildFly)
+```powershell
+cd "C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\user-service"
+$env:JAVA_HOME = "C:\Program Files\Java\jdk-25"; .\mvnw.cmd clean package wildfly:run
+```
+Wait for: `WildFly 35.0.1.Final started` and `Deployed "user-service.war"`
+
+### Step 3: Start Service Catalog (new terminal)
+```powershell
+cd "C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\service-catalog"
+$env:JAVA_HOME = "C:\Program Files\Java\jdk-25"; .\mvnw.cmd spring-boot:run
+```
+
+### Step 4: Start Booking Service (new terminal)
+```powershell
+cd "C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\booking-service"
+$env:JAVA_HOME = "C:\Program Files\Java\jdk-25"; .\mvnw.cmd spring-boot:run
+```
+
+### Step 5: Start Notification Service (new terminal)
+```powershell
+cd "C:\Users\Abdulrahman Hossam\OneDrive\Desktop\Services Marketplace Platform\notification-service"
+$env:JAVA_HOME = "C:\Program Files\Java\jdk-25"; .\mvnw.cmd spring-boot:run
+```
